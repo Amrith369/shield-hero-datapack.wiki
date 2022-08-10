@@ -1,4 +1,5 @@
 # Shields<br>
+Various Shields can be unlocked and upgraded through this pack. I may add the ability to use `/trigger weapon_copy` to copy shields from other packs as well.<br>
 ## Basic Shield<br>
 Trigger Command: `/trigger basic_sh`<br>
 The Base Shield given to players that have the `Shield` tag. It cannot be upgraded, but once the Pipe & Rope Shield are mastered Shield Prison & Air Strike Shield can be used by crouching (Offhand for Prison, Mainhand for Air Strike)<br><br>
