@@ -15,6 +15,18 @@ The Leaf Shield increases the user's odds of finding Medicinal Herbs when breaki
 Unlock: `/trigger absorb` after obtaining string<br>
 Trigger Command: `/trigger shield_rope`<br>
 The Rope Shield gives the user access to Air Strike Shield. This skill erects a barrier that can be used to block projectiles and cage enemies. It can also serve as a temporary foothold. Air Strike Shield is activated by crouching while holding the shield in your mainhand. While holding the shield in your offhand it can be used as a leash for moving mobs around.<br>
+## Chimera Viper Shield<br>
+Unlock: `/trigger absorb` after obtaining spider's eye<br>
+Trigger Command: `/trigger shield_viper`<br>
+Grants the user poison resistance. Blocking attacks will summon a pair of fangs in front of the user. Targets hit by the fangs will be poisoned (assuming poison effect can be applied)<br>
+## Black Dog Shield<br>
+Unlock: `/trigger absorb` after obtaining black dye<br>
+Trigger Command: `/trigger shield_dog`<br>
+Crouching while holding the shield activates alert shield which gives all nearby entities the glowing effect. After reaching proficiency 100 this skill can be activated anytime with `/trigger skill-alert`. Blocking with this shield summons fangs that snap at all surrounding entities.<br>
+## Dragon Hourglass Sand Shield<br>
+Unlock: `/trigger absorb` after obtaining redstone<br>
+Trigger Command: `/trigger shield_portal`<br>
+Grants the user access to portal shield skill. `/trigger set_warp_a` & `/trigger warp_a` is an example of usage. Using the first command sets the warp location. The latter teleports the player. Warps A & B can be used after shield acquisition. After reaching a proficiency of 100 Warp C can be used.<br>
 ## Pickax Shield<br>
 Unlock: `/trigger absorb` after obtaining an iron pickax<br>
 Trigger Command: `/trigger shield_pick`<br>
