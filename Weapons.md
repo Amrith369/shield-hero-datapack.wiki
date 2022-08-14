@@ -27,4 +27,20 @@ Grants the user access to Shield Prison by crouching while the shield is held in
 Unlock: `/trigger absorb` after obtaining ghast tear<br>
 Trigger Command: `/trigger shield_soul`<br>
 Gives the user access to Second Shield via crouching. This summons a second Air Strike Shield in front of the first. Can be used to box in enemies or stop more powerful projectiles. When blocking with the shield in the mainhand SP can be stolen from enemies (Soul Eat). <br>
+## Siderite Shield<br>
+Unlock: `/trigger weapon_copy` after obtaining siderite shield from piglin barter<br>
+Trigger Command: `/trigger shield_star`<br>
+Gives user access to Shooting Star Shield via crouching. Erects a mobile barrier that pushes entities away from the user. Durability increases as shield gains proficiency. Can be canceled with `/trigger staroff`<br>
+## Light Metal Shield<br>
+Unlock: `/trigger absorb` after obtaining light metal ore (chance for drop while pickax shield is in offhand while mining iron ore)<br>
+Trigger Command: `/trigger shield_ltm`<br>
+Crouching lets the user negate incoming magical attacks (Vex, Invoker Fangs, Thrown Potions)<br>
+## Whale Core Shield<br>
+Unlock: `/trigger absorb` after obtaining heart of the sea<br>
+Trigger Command: `/trigger shield_whale`<br>
+Grants the user increased mobility and breathing underwater. Bubble skill useable through command: `/trigger skill-bubble`<br>
+## Shield of Wrath<br>
+Unlock: `/trigger wrath` after getting tired of not doing damage<br>
+Trigger Command: `/trigger shield_wrath`<br>
+When blocking with this shield in your mainhand dark flames spread out causing burn and wither damage to any entities they come into contact with. Crouching while holding the shield in your mainhand will select a target approx 4 blocks in front of you. Looking up will activate Iron Maiden, while looking down will cast Blood Sacrifice. Both skills will consume all SP, and Blood Sacrifice causes your available health to drop to 10 (1/2 Bar). Additional effects linger for 10 mins afterward: Slowness, hunger, nausea, & mining fatigue.<br>
 
