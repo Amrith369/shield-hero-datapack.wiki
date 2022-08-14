@@ -4,7 +4,7 @@ This datapack adds the Legendary Shield to your minecraft world. It functions in
 ## Information:<br>
 [Installation](https://github.com/Amrith369/shield-hero-datapack/wiki/Installation)<br>
 [Weapons](https://github.com/Amrith369/shield-hero-datapack/wiki/Weapons)<br>
-Powerup Methods<br>
+[Powerup Methods](https://github.com/Amrith369/shield-hero-datapack/wiki/Power-Up-Methods)<br>
 Other Items<br>
 
 ## Credits
