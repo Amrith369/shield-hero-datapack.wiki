@@ -1,0 +1,7 @@
+# Power Ups<br>
+The shields can be enhanced to boost their stats and abilities. There are currently 2 Power Up methods.<br>
+## Weapon Mastery<br>
+As a weapon is used it gains proficiency points over time. This gain caps at 100. By resetting the mastery level using `/trigger take_energy set x` where x is the proficiency you want to take, you gain energy points or EP. 1 proficiency point = 20 EP. EP can be checked with `/trigger check_energy`. This energy can be deposited on to a weapon with `/trigger give_energy set x` where x is once again the amount of proficiency you with to add. Using this command you can raise the overall potential and rarity of the weapon.<br>
+Weapon rarity goes as such: `C - UC - R - SR - AR`, with C being proficiency 0-100 and AR being proficiency 500.<br>
+## Smelting<br>
+By smelting your shields with various materials, the base stats can be increased multiplicatively. To smelt you must hold the target shield in your mainhand and the upgrade material in your offhand. The material requirement changes after each successful smelt. The materials are as follows: iron ingot, nether quartz, diamond, heart of the sea, and nether star. Use the command `/trigger smelt` to start the process. **Each smelt has a 50/50 chance of failing.** Should the smelt fail, its smelt level is reset. The smelt lvl is denoted as a +1-5 at the end of the shield's name. More often than not, the material is lost after attempting a smelt (regardless of whether it's a success or failure).
